@@ -1,0 +1,14 @@
+a{
+    font-size: 70px;
+    background-color: #009688;
+    color: white;
+    text-decoration: none;
+    width: 230px;
+    padding: 20px 0px;
+    display: block;
+    margin: 20px auto;
+    border-bottom: 10px solid #00514a;
+    text-align: center;
+    text-transform: capitalize;
+    font-family: Arial, Helvetica, sans-serif;
+}
