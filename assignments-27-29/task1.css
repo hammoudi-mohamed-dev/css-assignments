@@ -1,0 +1,46 @@
+.parent{
+    width: 800px;
+    background-color: rgb(237, 237, 237, 0.5);
+}
+
+.first,
+.second p,
+.third p,
+.fourth p{    
+    background-color: #eeeeee;
+    text-align: center;
+    float: left;
+    margin-left: 15px;
+    margin-top: 15px;
+    height: 45px;
+    line-height: 45px;
+
+}
+
+
+.first{
+    width: calc(100% - 30px);
+}
+.second p {
+    width: calc(( 100% - 60px ) / 3);
+    float: left;
+}
+
+.third p{
+    width: calc((100% - 45px) / 2);
+    float: left;
+}
+
+
+
+.fourth p {
+    width: calc((100% - 75px) / 4);
+    float: left;
+    margin-bottom: 15px;
+
+}
+
+.clear{
+    clear: both;
+    display: block;
+}
