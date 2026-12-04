@@ -1,0 +1,21 @@
+div{
+    width: 100px;
+    height: 100px;
+    margin: auto;
+    background-color: #eeeeee ;
+    border-top-right-radius: 50px;
+    border-top-left-radius: 10px 15px;    
+    border-bottom-left-radius: 50px;
+    border-bottom-right-radius: 10px 15px ;
+    -webkit-box-shadow: 5px 5px 10px -2px gray inset , -5px -5px 10px -2px gray inset;
+    -moz-box-shadow: 5px 5px 10px -2px gray inset , -5px -5px 10px -2px gray inset;
+    -ms-box-shadow: 5px 5px 10px -2px gray inset , -5px -5px 10px -2px gray inset;
+    -o-box-shadow: 5px 5px 10px -2px gray inset , -5px -5px 10px -2px gray inset;
+    box-shadow: 5px 5px 10px -2px gray inset , -5px -5px 10px -2px gray inset;
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+
+}
