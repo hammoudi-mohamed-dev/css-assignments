@@ -1,0 +1,38 @@
+div{
+    width: 100px;
+    height: 100px;
+    border: 2px solid black;
+    background-color: #eeeeee;
+    border-radius: 52px;
+    margin: 15px ;
+    display: inline-block;  
+    position: relative;  
+    counter-increment: counter-member;
+    -webkit-box-shadow: 5px 5px 0px 0px #0896ff , -5px -5px 0px 0px #ff0066 ;
+    -moz-box-shadow: 5px 5px 0px 0px #0896ff , -5px -5px 0px 0px #ff0066;
+    -ms-box-shadow: 5px 5px 0px 0px #0896ff , -5px -5px 0px 0px  #ff0066;
+    -o-box-shadow: 5px 5px 0px 0px #0896ff , -5px -5px 0px 0px #ff0066;
+    box-shadow: 5px 5px 0px 0px #0896ff , -5px -5px 0px 0px #ff0066 ;
+}    
+
+div::before{
+    content: "Element";
+    position: absolute;
+    top: 40%;
+    left: 25%;
+}
+
+div::after{
+    content: counter(counter-member);
+    font-family: Arial, Helvetica, sans-serif;
+    width: 20px;
+    height: 20px;
+    line-height: 20px;
+    text-align: center;
+    position: absolute;
+    top: -11px;
+    left: 40px;
+    color: white;
+    background-color: black;
+    border-radius: 20px;
+}
