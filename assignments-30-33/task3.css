@@ -1,0 +1,39 @@
+.list{
+    width: 400px;
+    margin: auto;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.one,
+.two,
+.three{
+    background-color: #e4e4e4;
+    list-style-type: none; 
+    margin: 20px;
+    padding: 10px;
+}
+.aaa li,
+.two li,
+.three li{
+    height: 25px;
+    line-height: 25px;
+    text-indent: 5px;
+    background-color: white;
+    margin: 5px ;
+    
+
+}
+
+.aaa li{
+    list-style-position: outside ;
+}
+
+.bbb li{
+    list-style-position: outside ;
+    list-style-type: upper-roman;
+}
+
+.ccc li{
+    list-style-position: inside ;
+    padding-left: 0px;
+    margin-left: -40px;
+}
