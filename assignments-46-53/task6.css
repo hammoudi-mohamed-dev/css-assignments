@@ -1,0 +1,69 @@
+:root{
+    --backcolor: #ddd;
+    --space: 15px;
+    --fontfaml: Arial, Helvetica, sans-serif;
+}
+.page{
+    display: flex;
+    flex-direction: column ;
+    padding: var(--space);
+    background-color: #eee;
+    border-radius: 10px;
+}
+div .header{
+    display: flex;
+    flex-direction: row;
+    font-family: var(--fontfaml);
+    margin-bottom: var(--space);
+}
+div .logo{
+    background-color: var(--backcolor);
+    flex-grow: 1;
+    display: flex;
+    font-family: var(--fontfaml);
+    margin-right: var(--space);
+    align-items: center;
+    justify-content: center;
+}
+.links {
+    list-style: none;
+    font-family: var(--fontfaml);
+    margin: 0;
+    padding: 0;
+    flex-grow: 10;
+    background-color: var(--backcolor);
+    display: flex;
+    justify-content: flex-end;
+}
+.links li{
+    display: inline;
+    margin: var(--space);
+}
+
+.main-area{
+    display: flex;
+    flex-direction: row;
+    font-family: var(--fontfaml);
+    margin-bottom: var(--space); 
+    box-sizing: border-box;  
+    height: 250px; 
+}
+div .content{
+    background-color: var(--backcolor);
+    flex-grow: 4;
+    margin-right: var(--space);
+    padding: var(--space);
+}
+div .sidebar{
+    background-color: var(--backcolor);
+    flex-grow: 2;   
+    padding: var(--space);    
+}
+.footer{
+    display: flex;
+    flex-direction: row;
+    background-color: var(--backcolor);
+    font-family: var(--fontfaml);
+    justify-content: space-between;
+    padding: var(--space);
+}
