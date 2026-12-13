@@ -1,0 +1,26 @@
+div{
+    font-size: 0px !important;
+    background-color: rgb(218, 218, 218) !important;
+    width: 400px;
+    height: 40px ;
+    padding: 0px !important;
+    -webkit-box-sizing: border-box ;
+    -moz-box-sizing: border-box ;
+    -ms-box-sizing: border-box ;
+    -o-box-sizing: border-box ;
+    box-sizing: border-box ;
+    border: none !important;
+    margin: auto;
+    text-align: center;
+
+
+}
+div::before{
+    content: "Elzero";
+    color: black; 
+    font-size: 20px ; 
+    font-weight: bold;   
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 40px;    
+
+}
