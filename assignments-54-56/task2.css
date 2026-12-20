@@ -1,0 +1,27 @@
+input{
+    border: 0;
+    background-color: #eee;
+    caret-color: red;
+    outline: 0;
+    width: 100%;
+}
+div{
+    width: 600px;
+    margin: 20px auto;
+    box-sizing: border-box;
+    display: block;
+    padding: 10px;
+    background-color: #eee;
+    position: relative;
+}
+div::after {
+    content: "";
+    background-image: linear-gradient( to right, red 50%, green 50% );
+    height: 4px;
+    width: 100%;
+    border: 0;
+    padding: 0;
+    position: absolute;
+    left: 0;
+    bottom: 0;
+}

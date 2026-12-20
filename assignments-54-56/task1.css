@@ -1,0 +1,42 @@
+div{
+    width: 600px;
+    margin: 20px auto;
+    padding: 20px;
+    box-sizing: border-box;
+    border-left: 10px solid red ;
+    border-right: 10px solid #673AB7;
+    background-color: #eee;
+    font-weight: bold;
+    text-align: center;
+    position: relative;
+}
+div::first-letter{
+    color: red;
+}
+
+div::before,
+div::after{
+    content: "";
+    position: absolute;
+    right: -10px;
+    height: 10px;
+    width: 600px;
+    background-image: linear-gradient(
+        to right,
+        red 20%,
+        blue 20%,
+        blue 40%,
+        #4CAF50 40%,
+        #4CAF50 60%,
+        #E91E63 60%,
+        #E91E63 80%,
+        #673AB7 80%
+    );
+}
+div::before{
+    top: -10px;
+}
+div::after {
+    bottom: -10px;
+}
+
